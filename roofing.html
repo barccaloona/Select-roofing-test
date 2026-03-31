@@ -12,6 +12,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .service-intro__inner { grid-template-columns: 1fr 1.5fr; gap: 48px; align-items: center; }
+    .feature-tile { padding: 26px 28px; }
+    .feature-tile__title { font-size: 16px; }
+    .feature-tile__desc { font-size: 18px; }
+    .offer-card__title { font-size: 16px; }
+    .offer-card__desc { font-size: 18px; }
+    .benefit-item__title { font-size: 16px; }
+    .benefit-item__desc { font-size: 18px; }
+  </style>
 </head>
 <body>
 
@@ -21,7 +31,7 @@
     <div class="topbar__inner">
       <div class="topbar__contact">
         <a href="tel:+15406227087"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg> (540) 622-7087</a>
-        <a href="mailto:Guilbert@selectroofingva.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> Guilbert@selectroofingva.com</a>
+        <a href="mailto:guilbert@selectroofinginc.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> guilbert@selectroofinginc.com</a>
       </div>
       <div class="topbar__social">
         <a href="#" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
@@ -70,7 +80,7 @@
 
 <!-- PAGE HERO -->
 <section class="page-hero">
-  <div class="page-hero__bg" style="background-image: url('brand_assets/images/roofing.jpeg');"></div>
+  <div class="page-hero__bg" style="background-image: url('brand_assets/images/roofing_fix.jpg');"></div>
   <div class="page-hero__overlay"></div>
   <div class="page-hero__content">
     <div class="container">
@@ -96,7 +106,7 @@
       <div class="service-intro__text scroll-anim anim-fade-up">
         <span class="section-label">What We Do</span>
         <h2>Virginia's Premier Roofing Specialists</h2>
-        <p>From a single missing shingle to a complete roof overhaul, Select Roofing delivers exceptional craftsmanship on every project. Our GAF-certified crews work with the industry's finest materials to ensure your roof protects your family for decades to come.</p>
+        <p>From a single missing shingle to a complete roof overhaul, Select Roofing delivers exceptional craftsmanship on every project. Our certified crews work with the industry's finest materials to ensure your roof protects your family for decades to come.</p>
         <p>We serve residential and commercial clients throughout Northern Virginia and the Washington DC metro area, with fully licensed and insured crews available for any scope of work.</p>
       </div>
       <div class="service-intro__features scroll-anim anim-fade-up delay-2">
@@ -114,11 +124,6 @@
           <div class="feature-tile__icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
           <div class="feature-tile__title">Insurance Claims</div>
           <div class="feature-tile__desc">We work directly with your insurance company to simplify storm damage claims.</div>
-        </div>
-        <div class="feature-tile">
-          <div class="feature-tile__icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
-          <div class="feature-tile__title">GAF Certified</div>
-          <div class="feature-tile__desc">Certified installer status with access to exclusive extended warranty programs.</div>
         </div>
       </div>
     </div>
@@ -168,27 +173,22 @@
       <div class="process-step scroll-anim anim-fade-up delay-1">
         <div class="process-step__num">01</div>
         <div class="process-step__title">Free Inspection</div>
-        <p class="process-step__desc">We assess your roof's condition with a thorough on-site evaluation at no charge.</p>
       </div>
       <div class="process-step scroll-anim anim-fade-up delay-2">
         <div class="process-step__num">02</div>
         <div class="process-step__title">Detailed Quote</div>
-        <p class="process-step__desc">Transparent, itemized pricing with no hidden fees, you know exactly what you're paying for.</p>
       </div>
       <div class="process-step scroll-anim anim-fade-up delay-3">
         <div class="process-step__num">03</div>
         <div class="process-step__title">Material Selection</div>
-        <p class="process-step__desc">Choose from our curated selection of premium shingles, metal panels, and flat systems.</p>
       </div>
       <div class="process-step scroll-anim anim-fade-up delay-4">
         <div class="process-step__num">04</div>
         <div class="process-step__title">Installation</div>
-        <p class="process-step__desc">Expert installation by our certified crew, completed on time and to the highest standard.</p>
       </div>
       <div class="process-step scroll-anim anim-fade-up" style="animation-delay:0.75s">
         <div class="process-step__num">05</div>
         <div class="process-step__title">Final Walkthrough</div>
-        <p class="process-step__desc">Complete quality inspection with you before sign-off. We don't leave until you're satisfied.</p>
       </div>
     </div>
   </div>
@@ -293,8 +293,8 @@
       <div>
         <div class="footer__col-title">Contact</div>
         <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></span><span>(540) 622-7087</span></div>
-        <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span><span>Guilbert@selectroofingva.com</span></div>
-        <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></span><span>P.O. Box 204, Haymarket VA 20168</span></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span><span>guilbert@selectroofinginc.com</span></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></span><span>754 Ash St, Strasburg VA 22657<br>P.O. Box 204, Haymarket VA 20168</span></div>
       </div>
     </div>
     <div class="footer__bottom">
