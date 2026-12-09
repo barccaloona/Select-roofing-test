@@ -10,61 +10,84 @@
   <meta name="twitter:image" content="brand_assets/logos/Logo.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-<div class="topbar"><div class="container"><div class="topbar__inner">
-  <div class="topbar__contact">
-    <a href="tel:+15406227087"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg> (540) 622-7087</a>
-    <a href="mailto:guilbert@selectroofinginc.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> guilbert@selectroofinginc.com</a>
-  </div>
-  <div class="topbar__social"><a href="#" aria-label="Facebook"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a></div>
-</div></div></div>
-
-<header class="header"><div class="header__inner">
-  <div class="header__right" style="justify-content:flex-start;">
-    <a href="contact.html" class="btn btn--gold nav__cta">Free Assessment</a>
-    <button class="hamburger" aria-label="Menu" onclick="document.getElementById('mobile-nav').classList.toggle('open')">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-  <a href="index.html" class="header__logo"><img src="brand_assets/logos/Logo_Transparrnt.png" alt="Select Roofing" /></a>
-  <nav class="nav">
-    <div class="nav__dropdown-wrap">
-      <a href="index.html#services" class="nav__link active" style="display:inline-flex;align-items:center;gap:5px;">Services <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="opacity:0.65;flex-shrink:0;"><path d="M7 10l5 5 5-5z"/></svg></a>
-      <div class="nav__dropdown">
-        <a href="roofing.html" class="nav__dropdown-item">Roofing</a>
-        <a href="siding.html" class="nav__dropdown-item">Siding</a>
-        <a href="windows.html" class="nav__dropdown-item">Windows &amp; Doors</a>
-        <a href="gutters.html" class="nav__dropdown-item">Gutters</a>
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <div class="nav__inner">
+      <a href="home-v2.html" class="nav__logo" aria-label="Select Roofing home">
+        <img src="brand_assets/logos/Logo_Transparrnt.png" alt="Select Roofing" />
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <button class="nav__link" id="megaTrigger" type="button" aria-expanded="false" aria-controls="navMega"><span class="nav__txt">Services</span><svg class="nav__chev" width="11" height="7" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="m2 2 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <a class="nav__link" href="home-v2.html#process"><span class="nav__txt">Our process</span></a>
+        <a class="nav__link" href="home-v2.html#about"><span class="nav__txt">About</span></a>
+        <a class="nav__link" href="contact.html"><span class="nav__txt">Contact</span></a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__link nav__phone" href="tel:+15406227087"><span class="nav__txt">(540) 622-7087</span></a>
+        <a class="btn btn--sky" href="contact.html">Free assessment</a>
+        <button class="nav__toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer"><span class="nav__burger" aria-hidden="true"><i></i><i></i></span></button>
       </div>
     </div>
-    <a href="index.html#about" class="nav__link">About</a>
-    <a href="contact.html" class="nav__link">Contact</a>
-  </nav>
-</div></header>
-<nav class="mobile-nav" id="mobile-nav">
-  <a href="index.html#services">Services</a>
-  <a href="roofing.html" style="padding-left:36px;font-size:12px;opacity:0.75">Roofing</a>
-  <a href="siding.html" style="padding-left:36px;font-size:12px;opacity:0.75">Siding</a>
-  <a href="windows.html" style="padding-left:36px;font-size:12px;opacity:0.75">Windows &amp; Doors</a>
-  <a href="gutters.html" style="padding-left:36px;font-size:12px;opacity:0.75">Gutters</a>
-  <a href="index.html#about">About</a>
-  <a href="contact.html">Contact</a>
-  <a href="contact.html">Free Assessment</a>
-</nav>
+  </div>
+  <div class="nav__veil" id="navVeil" aria-hidden="true"></div>
+  <div class="nav__mega" id="navMega">
+    <div class="nav__mega-inner">
+      <section class="nav__col">
+        <h2>Outside your home</h2>
+        <div class="nav__items">
+            <a class="nav__entry" href="roofing.html"><span class="nav__name">Roofing</span><span class="nav__detail">Replacements, storm repairs and new installs.</span></a>
+            <a class="nav__entry" href="siding.html"><span class="nav__name">Siding</span><span class="nav__detail">Low-maintenance siding that stands up to the weather.</span></a>
+            <a class="nav__entry" href="windows.html" aria-current="page"><span class="nav__name">Windows and doors</span><span class="nav__detail">Energy-efficient units that cut heating costs.</span></a>
+            <a class="nav__entry" href="gutters.html"><span class="nav__name">Gutters</span><span class="nav__detail">Seamless gutters that keep water off your foundation.</span></a>
+        </div>
+      </section>
+      <section class="nav__col">
+        <h2>More services</h2>
+        <div class="nav__items">
+            <a class="nav__entry" href="insulation.html"><span class="nav__name">Insulation</span><span class="nav__detail">Attic and wall insulation for a more even, efficient home.</span></a>
+            <a class="nav__entry" href="emergency.html"><span class="nav__name">Emergency repairs</span><span class="nav__detail">Storm and leak damage, tarped and repaired fast.</span></a>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div class="nav__drawer" id="navDrawer">
+    <div class="nav__dbody">
+      <div>
+        <button class="nav__mrow" id="mServices" type="button" aria-expanded="false" aria-controls="mServicesList">Services <svg class="nav__chev" width="11" height="7" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="m2 2 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nav__sub" id="mServicesList" hidden>
+        <a href="roofing.html">Roofing</a>
+        <a href="siding.html">Siding</a>
+        <a href="windows.html" aria-current="page">Windows and doors</a>
+        <a href="gutters.html">Gutters</a>
+        <a href="insulation.html">Insulation</a>
+        <a href="emergency.html">Emergency repairs</a>
+        </div>
+      </div>
+      <a class="nav__mrow" href="home-v2.html#process">Our process</a>
+      <a class="nav__mrow" href="home-v2.html#about">About</a>
+      <a class="nav__mrow" href="contact.html">Contact</a>
+    </div>
+    <div class="nav__dfoot">
+      <a class="btn btn--sky" href="contact.html">Schedule a free assessment</a>
+      <a class="btn btn--outline" href="tel:+15406227087">Call (540) 622-7087</a>
+    </div>
+  </div>
+</header>
 
 <section class="page-hero">
   <div class="page-hero__bg" style="background-image: url('brand_assets/images/Windows.jpeg');"></div>
   <div class="page-hero__overlay"></div>
   <div class="page-hero__content"><div class="container">
-    <div class="breadcrumb anim-fade-in delay-1"><a href="index.html">Home</a><span class="breadcrumb__sep">›</span><a href="index.html#services">Services</a><span class="breadcrumb__sep">›</span><span>Windows &amp; Doors</span></div>
+    <div class="breadcrumb anim-fade-in delay-1"><a href="home-v2.html">Home</a><span class="breadcrumb__sep">›</span><a href="home-v2.html#services">Services</a><span class="breadcrumb__sep">›</span><span>Windows &amp; Doors</span></div>
     <h1 class="page-hero__title anim-fade-up delay-1">Windows &amp;<br><em>Doors</em></h1>
     <p class="page-hero__sub anim-fade-up delay-2">Energy-efficient window and door installations that enhance comfort, reduce heating costs, and dramatically boost your home's curb appeal.</p>
     <div class="page-hero__actions anim-fade-up delay-3">
-      <a href="contact.html" class="btn btn--gold">Get a Free Quote</a>
+      <a href="contact.html" class="btn btn--primary">Get a Free Quote</a>
       <a href="tel:+15406227087" class="btn btn--ghost">Call (540) 622-7087</a>
     </div>
   </div></div>
@@ -72,7 +95,6 @@
 
 <section class="service-intro"><div class="container"><div class="service-intro__inner">
   <div class="service-intro__text scroll-anim anim-fade-up">
-    <span class="section-label">What We Do</span>
     <h2>Windows & Doors That Perform</h2>
     <p>Old, drafty windows and doors account for up to 30% of a home's energy loss. Select Roofing installs premium, energy-efficient windows and doors that keep your home comfortable year-round while reducing utility bills.</p>
     <p>From classic double-hung windows to sliding glass patio doors and custom entry doors, we handle the full installation, measurements, removal, installation, and finishing trim work.</p>
@@ -103,8 +125,7 @@
 
 <section class="service-offer"><div class="container">
   <div class="service-offer__header scroll-anim anim-fade-up">
-    <span class="section-label">Window & Door Services</span>
-    <h2 class="section-title section-title--center">What We Offer</h2>
+    <h2 class="section-title">Window &amp; door services</h2>
   </div>
   <div class="offer-grid">
     <div class="offer-card scroll-anim anim-fade-up delay-1">
@@ -132,8 +153,7 @@
 
 <section class="process"><div class="container">
   <div class="process__header scroll-anim anim-fade-up">
-    <span class="section-label">How It Works</span>
-    <h2 class="section-title section-title--light section-title--center">Our Process</h2>
+    <h2 class="section-title section-title--light">Our Process</h2>
   </div>
   <div class="process-steps">
     <div class="process-step scroll-anim anim-fade-up delay-1"><div class="process-step__num">01</div><div class="process-step__title">Measurement</div><p class="process-step__desc">Precise on-site measurements to ensure every window and door is ordered to exact spec.</p></div>
@@ -146,8 +166,7 @@
 
 <section class="benefits"><div class="container">
   <div class="benefits__header scroll-anim anim-fade-up">
-    <span class="section-label">The Select Difference</span>
-    <h2 class="section-title section-title--center">Why Choose Select Roofing</h2>
+    <h2 class="section-title">Why Choose Select Roofing</h2>
   </div>
   <div class="benefits-grid">
     <div class="benefit-item scroll-anim anim-fade-up delay-1">
@@ -170,11 +189,10 @@
 
 <section class="related"><div class="container">
   <div class="related__header scroll-anim anim-fade-up">
-    <span class="section-label">More From Select Roofing</span>
-    <h2 class="section-title section-title--center">Our Other Services</h2>
+    <h2 class="section-title">Our Other Services</h2>
   </div>
   <div class="related-grid">
-    <a href="roofing.html" class="related-card"><div class="related-card__img" style="background-image: url('brand_assets/images/roofing.jpeg');"></div><div class="related-card__body"><div class="related-card__title">Roofing</div><div class="related-card__link">Learn More →</div></div></a>
+    <a href="roofing.html" class="related-card"><div class="related-card__img" style="background-image: url('brand_assets/images/web/yard-sign.jpg');"></div><div class="related-card__body"><div class="related-card__title">Roofing</div><div class="related-card__link">Learn More →</div></div></a>
     <a href="siding.html" class="related-card"><div class="related-card__img" style="background-image: url('brand_assets/images/Siding.jpeg');"></div><div class="related-card__body"><div class="related-card__title">Siding</div><div class="related-card__link">Learn More →</div></div></a>
     <a href="gutters.html" class="related-card"><div class="related-card__img" style="background-image: url('brand_assets/images/Gutters.jpeg');"></div><div class="related-card__body"><div class="related-card__title">Gutters</div><div class="related-card__link">Learn More →</div></div></a>
   </div>
@@ -184,35 +202,54 @@
   <h2 class="cta-band__title scroll-anim anim-fade-up">Upgrade Your Windows & Doors</h2>
   <p class="cta-band__sub scroll-anim anim-fade-up delay-1">Schedule a free in-home assessment and we'll walk you through your best options, no pressure, just honest advice.</p>
   <div class="cta-band__actions scroll-anim anim-fade-up delay-2">
-    <a href="contact.html" class="btn btn--gold">Schedule Free Assessment</a>
+    <a href="contact.html" class="btn btn--primary">Schedule Free Assessment</a>
     <a href="tel:+15406227087" class="btn btn--ghost">Call (540) 622-7087</a>
   </div>
 </div></section>
 
-<footer class="footer"><div class="container">
-  <div class="footer__grid">
-    <div>
-      <div class="footer__logo"><img src="brand_assets/logos/Logo_Transparrnt.png" alt="Select Roofing" /></div>
-      <p class="footer__about">Virginia's premier roofing specialists. Licensed, insured, and dedicated to delivering premium craftsmanship on every project, residential and commercial.</p>
-      <div class="footer__social"><a href="#" aria-label="Facebook"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a></div>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="footer__logo"><img src="brand_assets/logos/Logo_Transparrnt.png" alt="Select Roofing" /></div>
+        <p class="footer__about">Family-owned roofing, siding, window and gutter contractor serving Virginia, West Virginia and Maryland. Licensed and insured.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <div class="footer__links">
+          <a href="roofing.html">Roofing</a>
+          <a href="siding.html">Siding</a>
+          <a href="windows.html">Windows and doors</a>
+          <a href="gutters.html">Gutters</a>
+          <a href="emergency.html">Emergency repair</a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <div class="footer__links">
+          <a href="home-v2.html#about">About</a>
+          <a href="home-v2.html#process">Our process</a>
+          <a href="home-v2.html#reviews">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer__links">
+          <a href="tel:+15406227087">(540) 622-7087</a>
+          <a href="mailto:guilbert@selectroofinginc.com">guilbert@selectroofinginc.com</a>
+          <span>754 Ash St, Strasburg VA 22657</span>
+          <span>P.O. Box 204, Haymarket VA 20168</span>
+        </div>
+      </div>
     </div>
-    <div><div class="footer__col-title">Company</div><div class="footer__links"><a href="index.html#about">About Us</a><a href="index.html#why">Why Select</a><a href="index.html#quality">Our Process</a><a href="#">Testimonials</a><a href="#">Careers</a></div></div>
-    <div><div class="footer__col-title">Contact</div>
-      <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></span><span>(540) 622-7087</span></div>
-      <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span><span>guilbert@selectroofinginc.com</span></div>
-      <div class="footer__contact-item"><span class="footer__contact-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></span><span>754 Ash St, Strasburg VA 22657<br>P.O. Box 204, Haymarket VA 20168</span></div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Select Roofing. Licensed and insured. VA Lic. #2705123456</span>
+      <nav aria-label="Legal"><a href="#">Privacy policy</a><a href="#">Terms of service</a></nav>
     </div>
   </div>
-  <div class="footer__bottom">
-    <div class="footer__copy">&copy; 2026 Select Roofing. All rights reserved. Licensed &amp; Insured. VA Lic. #2705123456</div>
-    <div class="footer__bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Sitemap</a></div>
-  </div>
-</div></footer>
+</footer>
 
-<script>
-  document.querySelectorAll('.mobile-nav a').forEach(link => { link.addEventListener('click', () => document.getElementById('mobile-nav').classList.remove('open')); });
-  const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } }); }, { threshold: 0.12 });
-  document.querySelectorAll('.scroll-anim').forEach(el => observer.observe(el));
-</script>
+<script src="site.js"></script>
 </body>
 </html>
