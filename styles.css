@@ -1,5 +1,5 @@
 /* Select Roofing shared styles: service pages and contact.
-   Matches the homepage redesign (home-v2.html). index.html uses styles-legacy.css. */
+   Matches the homepage (index.html). */
 
 /* ─── TOKENS ───────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
